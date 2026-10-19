@@ -384,23 +384,29 @@ cards:
       : DAN Factors Contributing to Decompression Stress, perfusion/effort/température, et Decompression
       Illness sources précédemment reconsultées ; Suunto Zoop Novo Decompression dives (https://www.suunto.com/Support/Product-support/suunto_zoop_novo/suunto_zoop_novo/features/decompression-dives/),
       fabricant actuel ; MFT GP-N4 mai2026 p.25. ; recto, choix et corrigé relus ; identité conservée'
+    - 'Clarification du 2026-10-19 : docs/reviews/CLARTE_CIRCULATION_AZOTE_2026-10-19.md ; DAN Factors Contributing to Decompression Stress, sections Workload et Thermal Stress (URL ci-dessus), et The Physiology of Compressed-Gas Diving, section Changes in Blood Volume Distribution (URL ci-dessus), consultés le 2026-10-19.'
     fact_check: pass
   fr:
-    question: Pourquoi l’effet de l’effort et du froid sur la désaturation dépend-il aussi du moment où
-      ils surviennent ?
+    question: Un plongeur fait un effort soutenu au fond, puis se refroidit pendant la remontée. Quels
+      effets ces deux situations peuvent-elles avoir sur l’azote dissous dans ses tissus ?
     choices:
-    - text: Une perfusion accrue au fond peut augmenter la charge ; un refroidissement à la remontée peut
+    - text: L’effort au fond peut augmenter l’absorption d’azote ; le refroidissement à la remontée peut
         ralentir son élimination
       correct: true
-    - text: Une perfusion accrue au fond augmente la charge ; l’élimination est ensuite accélérée dans
-        la même proportion
+    - text: L’effort au fond peut réduire l’absorption d’azote ; le refroidissement à la remontée peut
+        ralentir son élimination
       correct: false
-    - text: Une perfusion accrue au fond augmente la charge ; un refroidissement à la remontée accélère
-        son élimination
+    - text: L’effort au fond peut augmenter l’absorption d’azote ; le refroidissement à la remontée peut
+        accélérer son élimination
       correct: false
-    explanation: Les échanges dépendent notamment de la circulation sanguine. Un effort au fond peut augmenter
-      l’entrée d’azote ; un refroidissement à la remontée peut réduire son élimination. L’effet n’est
-      pas symétrique entre charge et décharge et dépend de l’intensité et du moment.
+    explanation: >-
+      Au fond, l’effort augmente le débit de sang dans les muscles actifs. Le sang peut ainsi
+      leur apporter davantage d’azote provenant de l’air respiré sous pression. Respirer davantage pendant
+      cet effort ne signifie donc pas absorber moins d’azote. À la remontée, le sang transporte l’azote
+      des tissus vers les poumons, où il est expiré. Le froid resserre les petits vaisseaux, notamment
+      ceux de la peau : moins de sang y circule, ce qui peut ralentir l’évacuation de l’azote de ces tissus.
+      Le retour du sang vers le centre du corps ne signifie donc pas que tous les tissus éliminent
+      plus vite leur azote.
 - id: n2-add-modele-001
   type: mcq
   anki_model: basic

@@ -116,6 +116,10 @@ Un test de crédibilité échoué impose une correction, même après une revue 
 - Devant des formulations différentes d'une procédure, rechercher le référentiel
   consolidé et consigner la différence. Une newsletter ou un article peut omettre
   une étape ; conserver les dates d'édition et de consultation distinctes.
+- Un constat peut aussi dévoiler un bilan : après « la température baisse », opposer
+  « pertes supérieures » à « pertes compensées » se résout sans connaître le cours.
+  Comparer des mécanismes plausibles (production, dépense énergétique, conservation),
+  afin que leur distinction exige la connaissance visée.
 
 ## 3. LENGTH — aucun indice de forme
 

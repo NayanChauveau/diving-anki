@@ -29,18 +29,31 @@ cards:
       and Diving production CO2/effort ; DAN Avoid the Chill (https://dan.org/safety-prevention/diver-safety/divers-blog/avoid-the-chill/)
       et Ameli hypothermie (https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/hypothermie),
       sources médicales reconsultées. ; recto, choix et corrigé relus ; identité conservée'
+    - 'Vérifié le 2026-10-16 — DAN, Avoid the Chill, 16 octobre 2020, Signs and Symptoms : pertes supérieures
+      à la production ; https://dan.org/safety-prevention/diver-safety/divers-blog/avoid-the-chill/'
+    - 'Vérifié le 2026-10-16 — OpenStax Biology 2e, 33.3 Homeostasis, Heat Conservation and Dissipation
+      : contractions musculaires et chaleur, frissons, vasoconstriction et débit périphérique ; https://openstax.org/books/biology-2e/pages/33-3-homeostasis'
+    - 'Revue ciblée du 2026-10-16 : docs/reviews/FROID_BILAN_THERMIQUE_2026-10-16.md ; même objectif et
+      même identité, distracteurs de mécanismes thermiques'
     fact_check: pass
   fr:
-    question: Un plongeur frissonne malgré une activité musculaire. Quel bilan explique que sa température
-      centrale puisse continuer à baisser ?
+    question: En eau froide, un plongeur frissonne et sa température centrale continue de baisser. Quelle
+      interprétation du bilan thermique est correcte ?
     choices:
-    - text: Les pertes vers le milieu dépassent la chaleur produite par l’organisme
+    - text: La production de chaleur augmente avec les frissons, mais reste inférieure aux pertes vers
+        l’eau.
       correct: true
-    - text: Les pertes vers le milieu sont compensées par la chaleur produite par l’organisme
+    - text: La production de chaleur diminue avec les frissons, car les contractions consomment les réserves
+        énergétiques.
       correct: false
-    explanation: La température centrale peut baisser si l’organisme perd plus de chaleur qu’il n’en produit.
-      Un bilan équilibré maintient la température ; un bilan excédentaire permet de réchauffer. Bouger
-      ou frissonner augmente la production mais ne garantit pas un bilan suffisant.
+    - text: La production de chaleur reste inchangée ; les frissons limitent les pertes en réduisant le
+        débit sanguin cutané.
+      correct: false
+    explanation: 'Les frissons sont des contractions musculaires qui consomment de l’énergie et produisent
+      de la chaleur. Cette dépense énergétique n’est donc pas une diminution de la production de chaleur.
+      Le plongeur continue à se refroidir si les pertes vers l’eau dépassent cette production accrue.
+      La réduction du débit sanguin cutané limite les pertes de chaleur : elle relève de la vasoconstriction,
+      pas des frissons.'
 - id: n2-froid-signes-001
   type: mcq
   anki_model: basic
