@@ -883,10 +883,11 @@ cards:
       conservé et hypothèses relues, MFT N3 p. 8 et 15.'
     fact_check: pass
   fr:
-    question: Pour une même phase théorique à 20 m, A a un bloc de 12 L à 150 bars et un débit de référence
-      de 20 L/min à 1 bar ; B, un bloc de 15 L à 150 bars et un débit de 30 L/min. Chacun doit conserver
-      60 bars à la fin de cette phase. Qui atteint ce seuil le premier ? Gaz parfait à température constante
-      ; prendre 3 bars absolus à 20 m.
+    question: Deux plongeurs, A et B, commencent ensemble une phase à profondeur constante de 20 m.
+      A dispose d’un bloc de 12 L à 150 bars et B d’un bloc de 15 L à 150 bars. Leurs débits respiratoires
+      de référence à 1 bar sont respectivement de 20 et 30 L/min ; leur ventilation reste constante.
+      Qui atteint 60 bars le premier, et après combien de temps pour chacun ? Gaz parfait à température
+      constante.
     explanation: '**B, après 15 min ; A après 18 min.** A : 12 × (150 − 60) = 1 080 L utilisables, puis
       1 080/(20 × 3) = 18 min. B : 15 × 90 = 1 350 L, puis 1 350/(30 × 3) = 15 min. Les 22,5 min utilisent
       pour B le débit de A ; 18 min pour chacun applique le résultat de A aux deux blocs et débits différents.
