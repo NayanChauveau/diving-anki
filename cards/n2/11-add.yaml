@@ -442,9 +442,7 @@ cards:
       fabricant actuel ; MFT GP-N4 mai2026 p.25. ; recto, choix et corrigé relus ; identité conservée'
     fact_check: pass
   fr:
-    question: Un Suunto Zoop Novo a suivi une plongée sans erreur et calcule sa désaturation. Quel lien
-      entre son calcul et le plongeur explique qu’un ADD reste possible malgré le respect des indications
-      ?
+    question: Comment un Suunto Zoop Novo détermine-t-il la désaturation du plongeur ?
     choices:
     - text: Il applique des paramètres physiologiques du modèle au profil du plongeur
       correct: true

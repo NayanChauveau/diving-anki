@@ -31,6 +31,9 @@ si son référent est présent sur la même carte ; il échoue s’il exige la p
 
 - Éviter « Quelle réserve faut-il pour ce retour ? » si le profil n’est pas donné.
   Fournir sur le recto les phases, débits, blocs, unités et pression finale utiles.
+- Éviter « pour une même phase » si le référent peut sembler être une autre carte.
+  Présenter directement les acteurs et la situation comparée. Chaque exercice doit
+  contenir toutes ses données, même lorsqu’un exercice voisin utilise des valeurs proches.
 - Poser une seule distinction. Ne pas assembler deux objectifs indépendants avec
   « et pourquoi », ni proposer un choix qui répond à une autre question.
 - Vérifier les classes : un brevet, une aptitude, une fonction et un document ne
