@@ -7,29 +7,35 @@ désaturation, matériel et préparation de la plongée.
 **585 cartes** : 583 QCM à une seule bonne réponse, et deux situations à réponse libre.
 Chaque carte explique la réponse, souvent avec un cas ou un calcul.
 
-**[Télécharger diving-fr.apkg](https://github.com/NayanChauveau/diving-anki/releases/latest/download/diving-fr.apkg)**
-· [Dernière version](https://github.com/NayanChauveau/diving-anki/releases/latest)
-· [Toutes les versions](https://github.com/NayanChauveau/diving-anki/releases)
+**[Installer Deck Manager sur AnkiWeb](https://ankiweb.net/shared/info/932198090)** ·
+**[Choisir la dernière version du deck](https://github.com/NayanChauveau/diving-anki/releases/latest)**
 
-## Installer
+Ce deck est conçu pour être installé et suivi avec **[Deck Manager](https://github.com/NayanChauveau/anki-deck-manager)** :
+il propose les nouvelles versions dans Anki, sans avoir à surveiller les sorties
+ni à télécharger chaque mise à jour à la main.
 
-Le plus simple est **[Deck Manager](https://github.com/NayanChauveau/anki-deckdock/)**.
+## Installer avec Deck Manager — recommandé
+
+Le plus simple est **[Deck Manager](https://ankiweb.net/shared/info/932198090)**.
 Cette extension installe le deck et propose une mise à jour quand une nouvelle version
 sort. Il faut Anki **26.09** ou plus récent.
 
 1. Installer [Anki Desktop](https://apps.ankiweb.net/).
-2. Installer Deck Manager, puis ouvrir **Outils → Deck Manager**.
-3. Ouvrir la [dernière version](https://github.com/NayanChauveau/diving-anki/releases/latest),
+2. Ouvrir [Deck Manager sur AnkiWeb](https://ankiweb.net/shared/info/932198090), copier le code
+   **`932198090`**, puis dans Anki : **Outils → Extensions → Télécharger des extensions**.
+   Coller le code, confirmer et redémarrer Anki.
+3. Ouvrir **Outils → Deck Manager**.
+4. Ouvrir la [dernière version](https://github.com/NayanChauveau/diving-anki/releases/latest),
    rubrique **Assets**, et copier le lien de `diving-fr.apkg`.
-4. Coller ce lien. Il a cette forme :
+5. Coller ce lien dans Deck Manager et confirmer l’import. Exemple de format :
 
 ```text
 https://github.com/NayanChauveau/diving-anki/releases/download/v0.1.0/diving-fr.apkg
 ```
 
 Le fichier s’appelle toujours `diving-fr.apkg`. Seul le numéro de version change.
-Deck Manager attend ce lien précis : le bouton **Télécharger** en haut de cette page
-ne convient pas.
+Deck Manager attend le lien du fichier dans une version `vX.Y.Z`, pas l’adresse
+de la page GitHub ni un lien `releases/latest`. Aucun compte GitHub ni token n’est nécessaire.
 
 À l’import, accepter les **préréglages de paquet** : 10 nouvelles cartes par jour,
 et jusqu’à 200 révisions.
@@ -95,8 +101,10 @@ Le rangement, les réglages et une ancienne installation sont détaillés dans l
 
 ## Mettre à jour
 
-Avec Deck Manager, Anki propose la nouvelle version au démarrage. **Importer**, puis
-confirmer le dialogue d’Anki.
+Avec Deck Manager, une nouvelle version est proposée au démarrage d’Anki
+(vérification automatique au plus une fois toutes les 24 heures). Importer la mise à
+jour, puis confirmer le dialogue d’Anki. On peut aussi différer la mise à jour ou
+lancer une vérification depuis **Outils → Deck Manager**.
 
 À la main :
 
