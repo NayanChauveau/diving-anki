@@ -953,3 +953,171 @@ cards:
       de groupe exploitable dans le tableau I. GPS désigne le groupe de plongée successive ; la limite
       générale de deux plongées par 24 heures ne rend pas toutes les premières plongées compatibles avec
       une successive.
+- id: n2-tables-remontee-rapide-001
+  type: mcq
+  deck: Désaturation
+  levels:
+  - N2
+  tags:
+  - chapitre::12
+  - tables
+  - complement-pdf::2026-10-31
+  status: reviewed
+  source_id: P646
+  review:
+    sources:
+    - 'FFESSM — Tables et mode d’emploi, juillet 2005, p.2–3 (remontée rapide, réimmersion en moins de
+      3 min, demi-profondeur, 5 min, au moins 2 min à 3 m) : https://ffessm-ctr-aura.fr/wp-content/uploads/2019/03/MN90.pdf
+      ; relu le 2026-10-31'
+    - N2-S05 — Tables MN90-FFESSM, Éditions GAP / Alain Foret, novembre 2013, p.2–3 ; procédure identique,
+      relue le 2026-10-31.
+    - 'Champ de la procédure 2024 : newsletter FFESSM novembre 2024 p.1 (« plongée à l’air avec un ordinateur »)
+      et Subaqua, Procédures de rattrapage lors de remontées anormales avec un ordinateur, publié le 14/11/2024,
+      modifié le 08/12/2025, relu le 2026-10-31 : https://subaqua.ffessm.fr/article/procedures-rattrapage-remontee-anormale-ordinateur'
+    - 'MFT N2 FFESSM mai 2026, p.12 : problème de table à l’air au niveau de la mer ; relu le 2026-10-31'
+    - 'Revue du lot : docs/reviews/MN90_COMPLEMENTS_N2_2026-10-31.md ; critique distincte, corrections et seconde
+      critique le 2026-10-31'
+    fact_check: pass
+  fr:
+    question: 'Exercice de tables MN90 : plongée simple à 30 m. Le plongeur remonte du fond jusqu’à la
+      surface à plus de 17 m/min. Il ne présente aucun signe d’accident et peut se réimmerger dans les
+      3 min. Quelle procédure applique-t-on ?'
+    choices:
+    - text: 5 min à 15 m, puis paliers recalculés avec au moins 2 min à 3 m
+      correct: true
+    - text: 3 min à 15 m, puis paliers recalculés avec au moins 2 min à 3 m
+      correct: false
+    - text: 5 min à 15 m, puis au moins 1 min à 6 m et 5 min à 3 m
+      correct: false
+    - text: 3 min à 15 m, puis au moins 1 min à 6 m et 5 min à 3 m
+      correct: false
+    explanation: 'La table fait redescendre à la demi-profondeur, soit la moitié de la profondeur utilisée
+      pour lire la table : 30 m donne 15 m. On y reste 5 min, on relit les paliers avec la durée comptée
+      jusqu’à la fin de cet arrêt, puis on remonte au premier palier à 15–17 m/min. Au moins 2 min à 3 m
+      sont faites même si la table n’indique aucun palier. Les 3 min sont le délai pour se réimmerger,
+      pas la durée de l’arrêt. La séquence 1 min à 6 m puis 5 min à 3 m appartient à la procédure fédérale
+      de 2024 pour une plongée à l’air conduite à l’ordinateur. Si la réimmersion est impossible, on agit
+      comme pour un accident : oxygène et alerte des secours.'
+- id: n2-tables-remontee-rapide-calcul-001
+  type: mcq
+  deck: Désaturation
+  levels:
+  - N2
+  tags:
+  - chapitre::12
+  - tables
+  - complement-pdf::2026-10-31
+  status: reviewed
+  source_id: P647
+  review:
+    sources:
+    - 'FFESSM — Tables et mode d’emploi, juillet 2005, p.2 (durée du début de la plongée à la fin du palier
+      à demi-profondeur) et p.4 (ligne 30 m : 20 min → 2 min à 3 m ; 25 min → 4 min ; 30 min → 9 min,
+      DTR 12, GPS I) : https://ffessm-ctr-aura.fr/wp-content/uploads/2019/03/MN90.pdf ; relu le 2026-10-31'
+    - N2-S05 — Tables MN90-FFESSM, Éditions GAP / Alain Foret, novembre 2013, p.3–4 ; règle et lignes identiques,
+      relues le 2026-10-31.
+    - 'Revue du lot : docs/reviews/MN90_COMPLEMENTS_N2_2026-10-31.md ; critique distincte, corrections et seconde
+      critique le 2026-10-31'
+    fact_check: pass
+  fr:
+    question: 'Exercice de tables MN90 : plongée simple, profondeur maximale 30 m. Départ de la surface
+      à 10 h 00, début de remontée à 10 h 20. La remontée est trop rapide ; le plongeur, sans signe d’accident,
+      se réimmerge aussitôt et termine ses 5 min à 15 m à 10 h 28. Avec quelle ligne de la table lit-on
+      les paliers ?'
+    choices:
+    - text: 30 m et 30 min
+      correct: true
+    - text: 30 m et 25 min
+      correct: false
+    - text: 30 m et 20 min
+      correct: false
+    - text: 15 m et 30 min
+      correct: false
+    explanation: 'La durée court du départ de la surface jusqu’à la fin des 5 min à demi-profondeur : de
+      10 h 00 à 10 h 28, soit 28 min, lues sur la ligne 30 min. La profondeur reste la profondeur maximale,
+      30 m ; l’arrêt à 15 m ne change pas la profondeur de la plongée. La ligne 30 m / 30 min donne 9 min
+      à 3 m, au-delà du minimum de 2 min imposé après une remontée rapide. 20 min oublie le temps passé
+      après le départ du fond ; 25 min n’ajoute que l’arrêt de 5 min et oublie la remontée, la surface
+      et la redescente.'
+- id: n2-tables-palier-interrompu-001
+  type: mcq
+  deck: Désaturation
+  levels:
+  - N2
+  tags:
+  - chapitre::12
+  - tables
+  - complement-pdf::2026-10-31
+  status: reviewed
+  source_id: P648
+  review:
+    sources:
+    - 'FFESSM — Tables et mode d’emploi, juillet 2005, p.3 (palier interrompu : réimmersion possible en moins
+      de 3 min, replonger au palier interrompu et le refaire entièrement) : https://ffessm-ctr-aura.fr/wp-content/uploads/2019/03/MN90.pdf
+      ; relu le 2026-10-31'
+    - N2-S05 — Tables MN90-FFESSM, Éditions GAP / Alain Foret, novembre 2013, p.1 et 3 (procédure FFESSM
+      depuis 1998 ; procédure Marine nationale distincte qui recommence l’ensemble des paliers) ; relu le 2026-10-31.
+    - 'Procédure 2024 avec ordinateur (poursuivre le palier et ajouter 3 min à 3 m) : newsletter FFESSM
+      novembre 2024 p.1 et article Subaqua modifié le 08/12/2025, relus le 2026-10-31 : https://subaqua.ffessm.fr/article/procedures-rattrapage-remontee-anormale-ordinateur'
+    - 'Revue du lot : docs/reviews/MN90_COMPLEMENTS_N2_2026-10-31.md ; critique distincte, corrections et seconde
+      critique le 2026-10-31'
+    fact_check: pass
+  fr:
+    question: 'Exercice de tables MN90-FFESSM : la table impose 1 min à 6 m puis 20 min à 3 m. Après 12 min
+      à 3 m, le plongeur émerge par erreur. Il ne présente aucun signe d’accident et peut redescendre en
+      moins de 3 min. Que fait-il ensuite ?'
+    choices:
+    - text: Refaire 20 min à 3 m
+      correct: true
+    - text: Faire les 8 min restantes à 3 m
+      correct: false
+    - text: Faire les 8 min restantes à 3 m, plus 3 min à 3 m
+      correct: false
+    - text: Refaire 1 min à 6 m, puis 20 min à 3 m
+      correct: false
+    explanation: 'Avec les tables fédérales, on redescend au palier interrompu et on le refait entièrement,
+      sans tenir compte des minutes déjà faites : 20 min à 3 m. Le palier de 6 m, terminé normalement,
+      n’est pas repris ; recommencer tous les paliers correspond au mode d’emploi de la Marine nationale.
+      Poursuivre le palier en ajoutant 3 min à 3 m est la procédure fédérale de 2024 pour une plongée
+      à l’air avec ordinateur. Les 12 min déjà faites au palier interrompu ne sont pas créditées : faire
+      seulement les 8 min restantes ne respecte pas la procédure des tables.'
+- id: n2-tables-majoration-arrondis-001
+  type: mcq
+  deck: Désaturation
+  levels:
+  - N2
+  tags:
+  - chapitre::12
+  - tables
+  - complement-pdf::2026-10-31
+  status: reviewed
+  source_id: P649
+  review:
+    sources:
+    - 'FFESSM — Tables et mode d’emploi, juillet 2005, p.2 (tableau II : azote résiduel et profondeur non
+      tabulés → valeur immédiatement supérieure ; tableau I : intervalle → valeur inférieure) et p.6 (tableau
+      II : 0,92 → 13 min à 20 m, 12 min à 22 m ; 0,95 → 17 min à 20 m, 15 min à 22 m) : https://ffessm-ctr-aura.fr/wp-content/uploads/2019/03/MN90.pdf
+      ; relu le 2026-10-31'
+    - N2-S05 — Tables MN90-FFESSM, Éditions GAP / Alain Foret, novembre 2013, p.1–2 et 6 ; mêmes règles
+      et valeurs, relues le 2026-10-31.
+    - 'Revue du lot : docs/reviews/MN90_COMPLEMENTS_N2_2026-10-31.md ; critique distincte, corrections et seconde
+      critique le 2026-10-31'
+    fact_check: pass
+  fr:
+    question: 'Exercice de tables MN90 : l’azote résiduel lu au tableau I vaut 0,93 et la deuxième plongée
+      est prévue à 21 m. Extrait du tableau II, en minutes : 0,92 → 13 à 20 m, 12 à 22 m ; 0,95 → 17 à
+      20 m, 15 à 22 m. Quelle majoration retient-on ?'
+    choices:
+    - text: 15 min
+      correct: true
+    - text: 12 min
+      correct: false
+    - text: 17 min
+      correct: false
+    - text: 13 min
+      correct: false
+    explanation: 'Au tableau II, les deux entrées s’arrondissent à la valeur supérieure : 0,93 devient 0,95
+      et 21 m devient 22 m, d’où 15 min. Arrondir l’azote vers le haut évite de sous-estimer l’azote restant ;
+      22 m est la profondeur qui servira ensuite à lire les paliers. 12 min arrondit l’azote résiduel vers
+      le bas, 17 min la profondeur, 13 min les deux. L’arrondi vers le bas concerne seulement l’intervalle
+      de surface au tableau I.'
