@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import subprocess
 import sys
 from collections.abc import Sequence
@@ -8,6 +9,7 @@ from pathlib import Path
 
 from diving_anki.anki_connect import AnkiConnectError, push_packages
 from diving_anki.build import build_collection
+from diving_anki.engrami import write_engrami
 from diving_anki.json_schema import default_schema_path, schema_matches, write_schema
 from diving_anki.load import LoadError, load_cards
 from diving_anki.paths import cards_dir, find_repo_root, templates_dir
@@ -112,6 +114,14 @@ def main(argv: Sequence[str] | None = None) -> int:
         include_drafts=args.include_drafts,
     )
     print(f"wrote {path} ({len(result.notes)} notes, {result.skipped_drafts} drafts skipped)")
+    # The same notes in the Engrami format (dist/engrami/fr/deck.json); CI sets the version.
+    engrami_path = write_engrami(
+        result,
+        templates=templates,
+        out_dir=out_dir / "engrami",
+        version=os.environ.get("ENGRAMI_VERSION") or "local",
+    )
+    print(f"wrote {engrami_path}")
     packages = [path]
 
     if args.command == "push":
