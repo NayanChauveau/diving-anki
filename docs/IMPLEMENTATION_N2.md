@@ -761,3 +761,17 @@ ont été recoupées avec le catalogue N2+N3. **339 cartes sont désormais rang�
 Les reprises gardent leurs IDs et leurs sources factuelles ; les tableaux et objectifs
 historiques ci-dessus ne sont pas renumérotés. Le rapport détaille les nouveaux objectifs
 (vision, surface, matériel, cas MN90, limites de retour et milieu) et les passages rejetés.
+
+## Compléments MN90 — 31 octobre 2026
+
+Nouveau recoupement du mode d’emploi FFESSM des tables (juillet 2005), croisé avec
+l’édition novembre 2013 et le MFT N2 mai 2026 p.12. Trois procédures propres au
+problème de table n’étaient pas interrogées. Altitude, nitrox, O2 en surface ou au
+palier, lecture inverse et utilisation planifiée restent exclus par le MFT N2.
+P409 et P410, écartés le 6 octobre, sont rouverts et couverts par P646–P648 ; **343 cartes
+sont désormais rangées dans N2**. Voir [la revue du lot](reviews/MN90_COMPLEMENTS_N2_2026-10-31.md).
+
+- [x] **P646** · QCM · Procédure — Remontée rapide MN90 : demi-profondeur, 5 min, au moins 2 min à 3 m.
+- [x] **P647** · QCM · Calcul — Remontée rapide MN90 : durée jusqu’à la fin de l’arrêt à demi-profondeur.
+- [x] **P648** · QCM · Procédure — Palier interrompu MN90-FFESSM : refaire entièrement le palier.
+- [x] **P649** · QCM · Lecture — Tableau II : arrondis supérieurs de l’azote résiduel et de la profondeur.

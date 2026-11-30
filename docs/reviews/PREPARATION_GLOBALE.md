@@ -438,8 +438,8 @@ l’explication contextualisée. Les scénarios conservés doivent apporter une 
 | P093 | Écarté | Gouvernance datée : hors objectif théorique. |
 | P094 | Écarté | Statistiques datées : hors objectif théorique. |
 | P255 | Tâche éditoriale | Revue médicale : exclure les prescriptions non validées. |
-| P409 | Écarté | Procédure historique de remontée rapide : conserver la comparaison documentaire V12, pas une seconde procédure à mémoriser. |
-| P410 | Écarté | Procédure historique de palier interrompu : même décision ; V12 reste obligatoire. |
+| P409 | Écarté | Procédure historique de remontée rapide : conserver la comparaison documentaire V12, pas une seconde procédure à mémoriser. Rouvert le 31/10/2026 : P646/P647, voir MN90_COMPLEMENTS_N2_2026-10-31.md. |
+| P410 | Écarté | Procédure historique de palier interrompu : même décision ; V12 reste obligatoire. Rouvert le 31/10/2026 : P648. |
 | P451 | Tâche éditoriale | Créer et vérifier les écrans pédagogiques. |
 | P546 | Tâche éditoriale | Créer le schéma original des deux étages. |
 
