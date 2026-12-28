@@ -1,5 +1,7 @@
 # Anki — Théorie de plongée
 
+[![Follow on Engrami](https://engrami.app/badge/nayan/diving-theory.svg)](https://engrami.app/fr/d/nayan/diving-theory)
+
 Un deck Anki en français pour réviser la théorie des **niveaux 2, 3 et 4**, dans le cadre
 français et du cursus FFESSM : réglementation, physique, prévention des accidents,
 désaturation, matériel et préparation de la plongée.
