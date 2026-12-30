@@ -9,59 +9,29 @@ désaturation, matériel et préparation de la plongée.
 **585 cartes** : 583 QCM à une seule bonne réponse, et deux situations à réponse libre.
 Chaque carte explique la réponse, souvent avec un cas ou un calcul.
 
-**[Installer Deck Manager sur AnkiWeb](https://ankiweb.net/shared/info/932198090)** ·
-**[Choisir la dernière version du deck](https://github.com/NayanChauveau/diving-anki/releases/latest)**
+Ce deck s’installe et se suit avec **[Engrami](https://engrami.app/fr/d/nayan/diving-theory)** :
+l’extension Engrami apporte chaque nouvelle version dans Anki, sans avoir à surveiller les
+sorties ni à télécharger chaque mise à jour à la main.
 
-Ce deck est conçu pour être installé et suivi avec **[Deck Manager](https://github.com/NayanChauveau/anki-deck-manager)** :
-il propose les nouvelles versions dans Anki, sans avoir à surveiller les sorties
-ni à télécharger chaque mise à jour à la main.
-
-## Installer avec Deck Manager — recommandé
-
-Le plus simple est **[Deck Manager](https://ankiweb.net/shared/info/932198090)**.
-Cette extension installe le deck et propose une mise à jour quand une nouvelle version
-sort. Il faut Anki **26.09** ou plus récent.
+## Installer avec Engrami
 
 1. Installer [Anki Desktop](https://apps.ankiweb.net/).
-2. Ouvrir [Deck Manager sur AnkiWeb](https://ankiweb.net/shared/info/932198090), copier le code
-   **`932198090`**, puis dans Anki : **Outils → Extensions → Télécharger des extensions**.
-   Coller le code, confirmer et redémarrer Anki.
-3. Ouvrir **Outils → Deck Manager**.
-4. Ouvrir la [dernière version](https://github.com/NayanChauveau/diving-anki/releases/latest),
-   rubrique **Assets**, et copier le lien de `diving-fr.apkg`.
-5. Coller ce lien dans Deck Manager et confirmer l’import. Exemple de format :
+2. Dans Anki : **Outils → Extensions → Télécharger des extensions**, coller le code de
+   l’[extension Engrami](https://ankiweb.net/shared/info/33416300), **`33416300`**,
+   confirmer et redémarrer Anki.
+3. Ouvrir la [page du deck sur Engrami](https://engrami.app/fr/d/nayan/diving-theory) et le
+   suivre. Ou, dans Anki, ouvrir **Outils → Engrami → Ajouter** et coller
+   `https://github.com/NayanChauveau/diving-anki`.
 
-```text
-https://github.com/NayanChauveau/diving-anki/releases/download/v0.1.0/diving-fr.apkg
-```
+À la première installation, le deck arrive avec son préréglage : 10 nouvelles cartes par
+jour, et jusqu’à 200 révisions.
 
-Le fichier s’appelle toujours `diving-fr.apkg`. Seul le numéro de version change.
-Deck Manager attend le lien du fichier dans une version `vX.Y.Z`, pas l’adresse
-de la page GitHub ni un lien `releases/latest`. Aucun compte GitHub ni token n’est nécessaire.
-
-À l’import, accepter les **préréglages de paquet** : 10 nouvelles cartes par jour,
-et jusqu’à 200 révisions.
-
-### Sans Deck Manager
-
-1. Télécharger [diving-fr.apkg](https://github.com/NayanChauveau/diving-anki/releases/latest/download/diving-fr.apkg).
-   Prendre le fichier dans **Assets**, pas l’archive **Source code**.
-2. Dans Anki : **Fichier → Importer**, puis confirmer.
-3. Activer l’import des préréglages de paquet.
-
-Le deck apparaît sous **Plongée**. Si Anki refuse le fichier, mettre l’application
-à jour et télécharger le paquet à nouveau. Le
-[manuel d’import](https://docs.ankiweb.net/importing/packaged-decks.html) décrit les options.
+Le deck apparaît sous **Plongée**.
 
 ### Sur le téléphone ou un autre ordinateur
 
-Après l’import sur l’ordinateur, connecter le profil à [AnkiWeb](https://ankiweb.net/)
+Après l’installation sur l’ordinateur, connecter le profil à [AnkiWeb](https://ankiweb.net/)
 et lancer **Synchroniser**. Utiliser le même compte sur les autres appareils.
-
-Sur iPhone et iPad : **AnkiMobile**. Sur Android : **AnkiDroid**. Les liens sont sur
-la [page de téléchargement d’Anki](https://apps.ankiweb.net/). Le
-[guide de synchronisation](https://docs.ankiweb.net/syncing.html) couvre la première
-configuration.
 
 ## Réviser
 
@@ -103,20 +73,14 @@ Le rangement, les réglages et une ancienne installation sont détaillés dans l
 
 ## Mettre à jour
 
-Avec Deck Manager, une nouvelle version est proposée au démarrage d’Anki
-(vérification automatique au plus une fois toutes les 24 heures). Importer la mise à
-jour, puis confirmer le dialogue d’Anki. On peut aussi différer la mise à jour ou
-lancer une vérification depuis **Outils → Deck Manager**.
+Chaque push réussi sur `main` publie une nouvelle version sur Engrami. Dans
+**Outils → Engrami**, **Vérifier** cherche les mises à jour et **Appliquer** les installe.
+Synchroniser ensuite les autres appareils.
 
-À la main :
-
-1. Télécharger à nouveau `diving-fr.apkg`.
-2. L’importer dans la **même** collection, sans supprimer le deck.
-3. Synchroniser les autres appareils.
-
-L’historique et les échéances des cartes déjà révisées sont conservés. L’import ajoute
-et met à jour les cartes. Celles qui ont disparu du paquet restent dans la collection :
-les retrouver dans **Parcourir** et les suspendre pour qu’elles ne reviennent plus.
+L’historique et les échéances des cartes déjà révisées sont conservés. La mise à jour ajoute
+et met à jour les cartes. Celles qui ont disparu du deck restent dans la collection avec
+l’étiquette `Engrami::Deleted` : les retrouver dans **Parcourir** et les suspendre pour
+qu’elles ne reviennent plus.
 Une première installation contient les 585 cartes actuelles.
 
 Une collection installée autrefois sous **Plongée → N2** garde ses cartes. Pour les
@@ -200,16 +164,8 @@ sources/        Documents privés, absents de Git
 
 ## Versions
 
-Chaque mise à jour publiée sur `main` reçoit un numéro `vX.Y.Z`, à partir de `v0.1.0`.
-Le paquet de cette version est à :
-
-```text
-https://github.com/NayanChauveau/diving-anki/releases/download/vX.Y.Z/diving-fr.apkg
-```
-
-C’est cette adresse que Deck Manager enregistre. Le lien
-[latest](https://github.com/NayanChauveau/diving-anki/releases/latest/download/diving-fr.apkg)
-en tête de page suit la dernière publication réussie. Si un contrôle échoue, aucune
+Chaque push sur `main` dont les contrôles réussissent publie une nouvelle version sur
+[Engrami](https://engrami.app/fr/d/nayan/diving-theory). Si un contrôle échoue, aucune
 nouvelle version n’est publiée.
 
 `git push origin main` envoie le dépôt sur GitHub et lance cette publication.
